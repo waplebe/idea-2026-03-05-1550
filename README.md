@@ -72,8 +72,8 @@ This project demonstrates a full-stack web application using a modern Python fra
 
 **Testing:**
 
-*   **Unit Tests:**  Added unit tests for the FastAPI endpoints to ensure they function correctly.
-*   **Integration Tests:**  Added basic integration tests to verify the interaction between the frontend and backend.
+*   **Unit Tests:** Added unit tests for the FastAPI endpoints to ensure they function correctly.
+*   **Integration Tests:** Added basic integration tests to verify the interaction between the frontend and backend.
 
 **Improvements:**
 
